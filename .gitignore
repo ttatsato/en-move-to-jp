@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+
+# 入出力ファイル (動画・字幕・書き起こし結果)
+input/**
+output/**
+outputs/**
+.outputs/**
+!input/.gitkeep
+!output/.gitkeep
+
+# 書き起こし・字幕の成果物 (どこにあっても無視)
+*.srt
+*.vtt
+*.ass
+
+# Whisperモデルキャッシュ
+.cache/
+models/
+
+# 動画・音声ファイル
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.ogg
+
+# OS / エディタ
+.DS_Store
+.idea/
+.vscode/
+*.swp
